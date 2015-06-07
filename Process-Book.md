@@ -64,3 +64,4 @@ _Monday 8/7_
 * _http://dragoneer.aisites.com/subgenres.html_
 * _http://housemusicevolution.weebly.com/styles.html_
 * _Echo Nest API_ - list of all documented music genres, retrieved by API request
+* _D3.js_
