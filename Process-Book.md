@@ -1,5 +1,66 @@
-Proces Book
-Daan Ensing (10003216)
-Minor Programmeren - project
+# Proces Book
+## Minor Programmeren - Final Project
 
-No updates yet. 
+### Week 22
+
+Week 22 mainly consisted out of researching and scraping to prepare my dataset, initially consisting of 71 genres. During the week, i brought the final number of genres down to a number of 50. Besides preparing my dataset, i did also test working with the Echo Nest API to retrieve artist specific information like related artists, popularity/familiarity, year of origin etc. 
+
+### Week 23
+
+_Monday 1/6_
+
+I mainly kept working on my dataset. Each sub-genre is now categorized in:
+* Genre name
+* Year of origin
+* Related genres
+
+_Tuesday 2/6_
+
+Today i started working with D3 to create my first prototype making use of the Bubble Chart lay out. Next to this, i figured out how to pass arguments via the browser's URL to give any chosen sub-genre as an argument to the next page in order to look up artists for this genre. 
+
+_Wednesday 3/6_
+
+Finished my Bubble Chart prototype. Although the first (working) prototype looks nice, i have come across a major problem. When initializing the bubble chart, all bubbles (in my case, the sub-genres) are drawn on the SVG element in order of the dataset. This means that it's not possible (it might be although not very convenient to try) to give specific screen coordinates to a bubble. 
+
+_Thursday_ 4/6
+
+Due to another course i'm following, i didn't get the chance to make any progress this day. 
+
+_Friday 5/6_
+
+My day started with making the decision to leave the bubble chart and start using a force directed layout. In order to do his, i had to rebuild my dataset, linking every sub-genre to another (source:target). This took my a few hours but i finished my first design in the afternoon. This design places the sub-genres as a (sort of) graph which shows connected sub-genres. 
+
+_Saturday 6/6_
+
+Today i started finetuning some things to make my visualization structured and clear:
+* Adding curved lines (links) between the nodes for aesthetic purposes.
+* Adding colors to the nodes which will get a function later on (grouping together specific genres).
+* When hovering over a node, the radius of the node grows.
+* When selecting a specific node, nodes that aren't connected change in opacity.
+
+After finishing these aspect, i started to continu the specific artists page (for a given genre) by incorporating the API results with real information on the screen. When selecting a given genre, an API request is made and gives back 30 (top) artists for this genre. Although the results look promising, it still needs some tweaking to filter out irrelevant artists and so. When selecting a specific artist, another API request is made and returns the following:
+* Familiarity
+* Hotness (based upon ratings from different sites)
+* Years active
+
+I've started with this return info which i can extend later on. 
+
+_Sunday 7/6_
+
+Today i finished a working prototype of the artists page. First, it gives 30 top artists for a given genre and places these artists on the screen with nodes and text. When selecting one of these artists, 29 new artists (nodes) with text will appear on the screen and the selected artist (for which the API looks for similar artists) is places on top. 
+
+### Week 24 
+
+_Monday 8/7_
+
+
+
+### References 
+* _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
+* _Last Night a DJ Saved My Life_ - Bill Brewster & Frank Broughton, ISBN 13: 9780802136886
+* _http://techno.org/electronic-music-guide/_
+* _http://en.wikipedia.org/wiki/List_of_electronic_music_genres_
+* _http://en.wikipedia.org/wiki/Techno_
+* _http://dragoneer.aisites.com/subgenres.html_
+* _http://housemusicevolution.weebly.com/styles.html_
+* _Echo Nest API_ - list of all documented music genres, retrieved by API request
