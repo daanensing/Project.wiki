@@ -49,6 +49,8 @@ _Sunday 7/6_
 
 Today i finished a working prototype of the artists page. First, it gives 30 top artists for a given genre and places these artists on the screen with nodes and text. When selecting one of these artists, 29 new artists (nodes) with text will appear on the screen and the selected artist (for which the API looks for similar artists) is placed on top with bold text and a larger corresponding node (the artists are shown beneath each other). 
 
+I've also started sorting and thinking about a mapping for the genres i chose as sub-genres to the genres available in the Echo Nest API. As an example, i have identified "Tech House" as 1 genre. The Echo Nest however makes, for an example, a differentiation between "Tech House", "Deep Tech House", "Funky Tech House" etc. This is important for the correctness of artists for a given genre when an API request is done. 
+
 ### Week 24 
 
 _Monday 8/7_
