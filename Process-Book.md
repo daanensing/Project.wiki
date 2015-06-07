@@ -47,7 +47,7 @@ I've started with this return info which i can extend later on.
 
 _Sunday 7/6_
 
-Today i finished a working prototype of the artists page. First, it gives 30 top artists for a given genre and places these artists on the screen with nodes and text. When selecting one of these artists, 29 new artists (nodes) with text will appear on the screen and the selected artist (for which the API looks for similar artists) is places on top. 
+Today i finished a working prototype of the artists page. First, it gives 30 top artists for a given genre and places these artists on the screen with nodes and text. When selecting one of these artists, 29 new artists (nodes) with text will appear on the screen and the selected artist (for which the API looks for similar artists) is placed on top with bold text and a larger corresponding node (the artists are shown beneath each other). 
 
 ### Week 24 
 
