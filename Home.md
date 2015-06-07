@@ -1,1 +1,1 @@
-Welcome to the Project wiki! Under process book, any info regarding the process of my project is found. 
+Welcome to the Project wiki! Any info regarding the progress of my project is found. 
