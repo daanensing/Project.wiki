@@ -55,7 +55,20 @@ I've also started sorting and thinking about a mapping for the genres i chose as
 
 _Monday 8/7_
 
+* Implemented scaling of artists based upon familiarity (x axis) and popularity (y axis). Each request gives back 30 artists.
+* Finished mapping: i wrote a function that returns specific search terms, depending on the genre. Still needs some fine tuning to prevent wrong artists showing up given a specific genre. 
+* Implemented D3 range/domain scaling variables in stead of the function i wrote to minimize my code.
 
+
+_Tuesday 9/7_
+
+* Cleaned up and structured my code. 
+* Implemented a new function to extract a query string from URL. The function i wrote myself kept giving errors. I now implemented a function retrieved from: http://stackoverflow.com/questions/901115/how-can-i-get-query-string-values-in-javascript
+* Cleaned up github repository.
+
+_Wednesday 10/7_
+
+...
 
 ### References 
 * _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
