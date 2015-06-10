@@ -69,9 +69,6 @@ _Tuesday 9/7_
 _Wednesday 10/7_
 
 * 
-*
-*
-*
 
 ### References 
 * _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
