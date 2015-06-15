@@ -68,7 +68,25 @@ _Tuesday 9/7_
 
 _Wednesday 10/7_
 
-* 
+* Added functionality in genres page. When hovering over a genre, the name of the genres shows as a (sort of) tooltip.
+* Added x and y axis in genres page (for year of origin (x) and intensity coefficient (y). 
+* Did some research in embedding the deezer music player on artists page.
+
+_Thursday 11/7_
+
+* Added x and y axis in artists page (for popularity (x) and familiarity (y). 
+* Added coloring function to artists page in which each artist gets a different color.
+* Added functionality when hovering over a page, the artist name shows as a (sort of) tooltip. 
+
+_Friday 12/7_ 
+
+* Added functionality to artists page: when clicking an artist, the name of the artist and a link to the Last FM artist page is added to the page (when simultaneously loading related artists for the selected artist). 
+* Added scaling functionality to artists page: Both familiarity and popularity can range between 0 and 1. However, when searching for related artists, the spread between the lowest and highest coefficients sometimes is very little. Because of this, if added a scaling property which transforms the lower and upper bounds of the x and y scales, depending on the minimum and maximum values for both familiarity and popularity coefficients. 
+
+_Monday 15/7_ 
+
+* Wrote code to retrieve additional artist information (Deezer artist ID and a linkt to a picture of artist). 
+* Embedded the deezer music player on artist page which looks for random songs from artist with deezer artist ID as input value. The player is updated when selecting a new artist. 
 
 ### References 
 * _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
