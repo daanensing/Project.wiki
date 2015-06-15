@@ -90,6 +90,7 @@ _Monday 15/7_
 * Wrote code to retrieve additional artist information (Deezer artist ID and a linkt to a picture of artist). 
 * Embedded the deezer music player on artist page which looks for random songs from artist with deezer artist ID as input value. The player is updated when selecting a new artist. 
 * Tried some things for solving an error in my code. Saving the deezer artist ID in a local variable gave errors sometimes. Looking into this problem tomorrow. 
+* Fixed issue above. Added a functionality which checks if an object is undefined or not. 
 
 ### References 
 * _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
