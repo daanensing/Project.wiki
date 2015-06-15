@@ -83,10 +83,13 @@ _Friday 12/7_
 * Added functionality to artists page: when clicking an artist, the name of the artist and a link to the Last FM artist page is added to the page (when simultaneously loading related artists for the selected artist). 
 * Added scaling functionality to artists page: Both familiarity and popularity can range between 0 and 1. However, when searching for related artists, the spread between the lowest and highest coefficients sometimes is very little. Because of this, if added a scaling property which transforms the lower and upper bounds of the x and y scales, depending on the minimum and maximum values for both familiarity and popularity coefficients. 
 
+### Week 25
+
 _Monday 15/7_ 
 
 * Wrote code to retrieve additional artist information (Deezer artist ID and a linkt to a picture of artist). 
 * Embedded the deezer music player on artist page which looks for random songs from artist with deezer artist ID as input value. The player is updated when selecting a new artist. 
+* Tried some things for solving an error in my code. Saving the deezer artist ID in a local variable gave errors sometimes. Looking into this problem tomorrow. 
 
 ### References 
 * _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
