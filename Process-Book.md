@@ -53,44 +53,54 @@ I've also started sorting and thinking about a mapping for the genres i chose as
 
 ### Week 24 
 
-_Monday 8/7_
+_Monday 8/6_
 
 * Implemented scaling of artists based upon familiarity (x axis) and popularity (y axis). Each request gives back 30 artists.
 * Finished mapping: i wrote a function that returns specific search terms, depending on the genre. Still needs some fine tuning to prevent wrong artists showing up given a specific genre. 
 * Implemented D3 range/domain scaling variables in stead of the function i wrote to minimize my code.
 
 
-_Tuesday 9/7_
+_Tuesday 9/6_
 
 * Cleaned up and structured my code. 
 * Implemented a new function to extract a query string from URL. The function i wrote myself kept giving errors. I now implemented a function retrieved from: http://stackoverflow.com/questions/901115/how-can-i-get-query-string-values-in-javascript
 * Cleaned up github repository.
 
-_Wednesday 10/7_
+_Wednesday 10/6_
 
 * Added functionality in genres page. When hovering over a genre, the name of the genres shows as a (sort of) tooltip.
 * Added x and y axis in genres page (for year of origin (x) and intensity coefficient (y). 
 * Did some research in embedding the deezer music player on artists page.
 
-_Thursday 11/7_
+_Thursday 11/6_
 
 * Added x and y axis in artists page (for popularity (x) and familiarity (y). 
 * Added coloring function to artists page in which each artist gets a different color.
 * Added functionality when hovering over a page, the artist name shows as a (sort of) tooltip. 
+* Code review done with Onno.
 
-_Friday 12/7_ 
+_Friday 12/6_ 
 
 * Added functionality to artists page: when clicking an artist, the name of the artist and a link to the Last FM artist page is added to the page (when simultaneously loading related artists for the selected artist). 
 * Added scaling functionality to artists page: Both familiarity and popularity can range between 0 and 1. However, when searching for related artists, the spread between the lowest and highest coefficients sometimes is very little. Because of this, if added a scaling property which transforms the lower and upper bounds of the x and y scales, depending on the minimum and maximum values for both familiarity and popularity coefficients. 
 
 ### Week 25
 
-_Monday 15/7_ 
+_Monday 15/6_ 
 
 * Wrote code to retrieve additional artist information (Deezer artist ID and a linkt to a picture of artist). 
 * Embedded the deezer music player on artist page which looks for random songs from artist with deezer artist ID as input value. The player is updated when selecting a new artist. 
 * Tried some things for solving an error in my code. Saving the deezer artist ID in a local variable gave errors sometimes. Looking into this problem tomorrow. 
-* Fixed issue above. Added a functionality which checks if an object is undefined or not. 
+* Fixed issue above. Added a functionality which checks if an object is undefined or not.
+
+_Tuesday 16/6_
+
+* Build a navigation bar with bootstrap theme.
+* Changed lay out for all pages an added some text where needed.  
+
+_Wednesday 17/6_
+
+* Code review with Onno.  
 
 ### References 
 * _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
