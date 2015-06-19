@@ -100,7 +100,16 @@ _Tuesday 16/6_
 
 _Wednesday 17/6_
 
-* Code review with Onno.  
+* Code review with Onno. 
+* Tried some things with lay out. 
+
+_Thursday 18/6_
+
+* Finished basic lay out with all functionalities.
+
+_Friday 19/6_
+
+* Finished lay out with first "story telling" texts.
 
 ### References 
 * _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
