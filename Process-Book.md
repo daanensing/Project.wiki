@@ -111,13 +111,10 @@ _Friday 19/6_
 
 * Finished lay out with first "story telling" texts.
 
-### References 
-* _Techno Rebels: The Renegades of Electronic Funk_ - Dan Sicko, ISBN-13: 978-0814334386 
-* _Last Night a DJ Saved My Life_ - Bill Brewster & Frank Broughton, ISBN 13: 9780802136886
-* _http://techno.org/electronic-music-guide/_
-* _http://en.wikipedia.org/wiki/List_of_electronic_music_genres_
-* _http://en.wikipedia.org/wiki/Techno_
-* _http://dragoneer.aisites.com/subgenres.html_
-* _http://housemusicevolution.weebly.com/styles.html_
-* _Echo Nest API_ - list of all documented music genres, retrieved by API request
-* _D3.js_
+### Week 26
+
+* Finalized all texts on page to create a smooth story telling aspect.
+* Chosen a license and finished all side documents for GIT repository like README and LICENSE. 
+* Wrote final report. 
+* Tested code before pushing final version to GIT. 
+* Prepared a small presentation for the final presentations on friday. 
